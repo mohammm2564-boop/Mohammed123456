@@ -1,0 +1,6 @@
+{
+  "name": "محاكي اليمن",
+  "description": "لعبة محاكاة وقرارات يومية باللهجة اليمنية المبسطة — عِش 30 يوماً في محافظات اليمن ووازن بين المال والطاقة والمزاج والسمعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

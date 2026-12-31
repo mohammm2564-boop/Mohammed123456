@@ -1,0 +1,92 @@
+import type { RouteDef } from '../game/types';
+
+export const ROUTES: RouteDef[] = [
+  {
+    id: 'haziz_mabar',
+    name: 'حزيز — معبر',
+    region: 'صنعاء ← ذمار',
+    distanceKm: 4.5,
+    laps: 2,
+    elevationDropM: 320,
+    difficulty: 'متوسط',
+    description: 'الطريق الجبلي الأشهر جنوب صنعاء بين القرى الحجرية، الدكاكين الشعبية، ومحطات الوقود.',
+    mapX: 39,
+    mapY: 42,
+    curveAmp: 30,
+    curveFreq: 0.0085,
+    roadHalfWidth: 8.6,
+    stations: [
+      { name: 'محطة حزيز', progress: 0.22, hasFuel: true },
+      { name: 'سوق قاع القيضي', progress: 0.52 },
+      { name: 'نقطة قحازة', progress: 0.78, hasFuel: true },
+      { name: 'مدخل معبر', progress: 0.98 },
+    ],
+    palette: {
+      ground: 0x7b5c43,
+      rock: 0x5c4230,
+      fogDay: 0xc9b59d,
+      fogSunset: 0xc97b5b,
+      fogNight: 0x101428,
+    },
+  },
+  {
+    id: 'uqbat_tharah',
+    name: 'عقبة ثرة',
+    region: 'البيضاء ← أبين',
+    distanceKm: 5.2,
+    laps: 2,
+    elevationDropM: 680,
+    difficulty: 'صعب',
+    description: 'منحدرات شاهقة ومنعطفات متتالية حادة تحتاج تحكماً هادئاً بالفرامل وتقديراً للسرعة.',
+    mapX: 54,
+    mapY: 62,
+    curveAmp: 46,
+    curveFreq: 0.012,
+    roadHalfWidth: 7.4,
+    stations: [
+      { name: 'رأس العقبة', progress: 0.2 },
+      { name: 'الاستراحة الجبلية', progress: 0.48, hasFuel: true },
+      { name: 'المنعطف الأوسط', progress: 0.74 },
+      { name: 'سهل لودر', progress: 0.98 },
+    ],
+    palette: {
+      ground: 0x6f5544,
+      rock: 0x4b382d,
+      fogDay: 0xbdaaa0,
+      fogSunset: 0xb86452,
+      fogNight: 0x0f1224,
+    },
+  },
+  {
+    id: 'hayjat_alabd',
+    name: 'هيجة العبد',
+    region: 'تعز ← طور الباحة',
+    distanceKm: 5.8,
+    laps: 3,
+    elevationDropM: 810,
+    difficulty: 'احترافي',
+    description: 'أخطر وأشهر عقبات اليمن؛ هبوط حاد وضيق في المسار يتطلب انتباهاً كاملاً مع كل لفة.',
+    mapX: 33,
+    mapY: 70,
+    curveAmp: 54,
+    curveFreq: 0.0135,
+    roadHalfWidth: 6.9,
+    stations: [
+      { name: 'مدخل التربة', progress: 0.18, hasFuel: true },
+      { name: 'منحدر الهيجة', progress: 0.46 },
+      { name: 'محطة السائلة', progress: 0.76, hasFuel: true },
+      { name: 'نهاية العقبة', progress: 0.98 },
+    ],
+    palette: {
+      ground: 0x6b6049,
+      rock: 0x4d4333,
+      fogDay: 0xbec0a8,
+      fogSunset: 0xc27b56,
+      fogNight: 0x111526,
+    },
+  },
+];
+
+export function getRouteDef(id: string): RouteDef {
+  return ROUTES.find((r) => r.id === id) || ROUTES[0];
+}
